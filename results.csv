@@ -1,0 +1,3 @@
+condition,n_generated,n_reference,mean_pairwise_distance,vendi_cosine,density_k10,coverage_k10
+FACT_off,500,547,0.9361,8.6428,0.2716,0.3729
+FACT_on,500,547,1.0188,12.6726,0.4306,0.6271

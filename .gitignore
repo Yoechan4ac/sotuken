@@ -1,0 +1,15 @@
+*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/NOTICE.md
+!/requirements.txt
+!/config.json
+!/augmentation.py
+!/models.py
+!/vqvae.py
+!/pixelsnail.py
+!/metrics.py
+!/experiment.py
+!/test_research.py
+!/results.csv
